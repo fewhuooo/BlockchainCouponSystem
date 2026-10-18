@@ -1,0 +1,18 @@
+{
+  "name": "@coupon/merchant-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "typecheck": "vue-tsc --noEmit && tsc -p tsconfig.node.json",
+    "preview": "vite preview --port 4174 --strictPort"
+  },
+  "dependencies": { "ethers": "6.17.0", "vue": "3.5.44" },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "6.0.10",
+    "vite": "8.3.4",
+    "vue-tsc": "3.3.13"
+  }
+}

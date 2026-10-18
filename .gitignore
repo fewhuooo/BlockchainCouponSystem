@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+*.log
+.env
+.env.*
+!.env.example
+*.local
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+packages/contracts/artifacts/
+packages/contracts/cache/
+packages/contracts/coverage/
+packages/contracts/deployments/*.json
+*.tsbuildinfo

@@ -1,0 +1,19 @@
+{
+  "name": "@coupon/contracts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "compile": "hardhat build",
+    "test": "hardhat test nodejs",
+    "typecheck": "tsc -p tsconfig.json",
+    "chain": "hardhat node --network localNode --hostname 127.0.0.1",
+    "deploy:local": "hardhat run scripts/deploy.ts --network localhost"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "4.2.1",
+    "@nomicfoundation/hardhat-node-test-runner": "3.1.1",
+    "ethers": "6.17.0",
+    "hardhat": "3.20.0"
+  }
+}

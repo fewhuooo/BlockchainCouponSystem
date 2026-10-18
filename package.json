@@ -1,0 +1,20 @@
+{
+  "name": "blockchain-coupon-system",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": ["apps/*", "packages/*"],
+  "engines": { "node": ">=24.14.0 <25", "npm": ">=11" },
+  "scripts": {
+    "dev:user": "npm run dev --workspace=@coupon/user-web",
+    "dev:merchant": "npm run dev --workspace=@coupon/merchant-web",
+    "build": "npm run build --workspace=@coupon/user-web && npm run build --workspace=@coupon/merchant-web",
+    "typecheck": "npm run typecheck --workspaces",
+    "test": "npm run contracts:test",
+    "contracts:compile": "npm run compile --workspace=@coupon/contracts",
+    "contracts:test": "npm run test --workspace=@coupon/contracts",
+    "contracts:deploy:local": "npm run deploy:local --workspace=@coupon/contracts",
+    "chain": "npm run chain --workspace=@coupon/contracts"
+  },
+  "devDependencies": { "@types/node": "24.19.2", "typescript": "5.9.3" }
+}
