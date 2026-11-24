@@ -7,11 +7,21 @@
     "dev": "vite",
     "build": "vue-tsc --noEmit && vite build",
     "typecheck": "vue-tsc --noEmit && tsc -p tsconfig.node.json",
-    "preview": "vite preview --port 4173 --strictPort"
+    "preview": "vite preview --port 4173 --strictPort",
+    "test:core": "tsx --test ../../tests/frontend/core.test.ts",
+    "test:e2e": "playwright test --config ../../tests/frontend/playwright.config.ts"
   },
-  "dependencies": { "ethers": "6.17.0", "vue": "3.5.44" },
+  "dependencies": {
+    "ethers": "6.17.0",
+    "qrcode": "^1.5.4",
+    "vue": "3.5.44"
+  },
   "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/qrcode": "^1.5.6",
     "@vitejs/plugin-vue": "6.0.10",
+    "fake-indexeddb": "^6.2.8",
+    "tsx": "^4.23.15",
     "vite": "8.3.4",
     "vue-tsc": "3.3.13"
   }

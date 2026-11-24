@@ -3,18 +3,30 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "workspaces": ["apps/*", "packages/*"],
-  "engines": { "node": ">=24.14.0 <25", "npm": ">=11" },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=24.14.0 <25",
+    "npm": ">=11"
+  },
   "scripts": {
     "dev:user": "npm run dev --workspace=@coupon/user-web",
     "dev:merchant": "npm run dev --workspace=@coupon/merchant-web",
-    "build": "npm run build --workspace=@coupon/user-web && npm run build --workspace=@coupon/merchant-web",
+    "build": "npm run build --workspace=@coupon/user-web && npm run build --workspace=@coupon/merchant-web && npm run build --workspace=@coupon/admin-web",
     "typecheck": "npm run typecheck --workspaces",
     "test": "npm run contracts:test",
+    "test:frontend": "npm run test:core --workspace=@coupon/user-web",
+    "test:frontend:e2e": "npm run test:e2e --workspace=@coupon/user-web",
     "contracts:compile": "npm run compile --workspace=@coupon/contracts",
     "contracts:test": "npm run test --workspace=@coupon/contracts",
     "contracts:deploy:local": "npm run deploy:local --workspace=@coupon/contracts",
-    "chain": "npm run chain --workspace=@coupon/contracts"
+    "chain": "npm run chain --workspace=@coupon/contracts",
+    "dev:admin": "npm run dev --workspace=@coupon/admin-web"
   },
-  "devDependencies": { "@types/node": "24.19.2", "typescript": "5.9.3" }
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "typescript": "5.9.3"
+  }
 }
