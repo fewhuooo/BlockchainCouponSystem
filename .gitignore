@@ -17,3 +17,11 @@ packages/contracts/deployments/*.json
 *.tsbuildinfo
 test-results/
 playwright-report/
+docs/Video/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.docx
+~$*.docx
